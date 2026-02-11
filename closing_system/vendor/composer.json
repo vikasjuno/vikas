@@ -1,0 +1,38 @@
+{
+    "name": "vikas/closing-system",
+    "description": "Balance Sheet Management System",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Vikas",
+            "email": "vikas@example.com"
+        }
+    ],
+    "require": {
+        "phpoffice/phpspreadsheet": "^1.29",
+        "tecnickcom/tcpdf": "^6.6",
+        "phpmailer/phpmailer": "^6.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "includes/functions.php",
+            "includes/session-manager.php"
+        ]
+    },
+    "scripts": {
+        "post-install-cmd": [
+            "@php -r \"copy('vendor/phpoffice/phpspreadsheet/samples/Basic/01simple.php', 'samples/simple_spreadsheet.php');\""
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
